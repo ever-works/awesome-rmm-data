@@ -1,0 +1,13 @@
+name: "Nizlo"
+description: "Nizlo is a cloud-hosted RMM platform for small MSPs and internal IT teams, with endpoint monitoring and inventory, alerts, Windows patching, scripts and scheduled automation, remote support, ticketing, reporting and an API. Windows has the deepest coverage, with agents for macOS and monitoring for Ubuntu. Paid plans start at $59/month, with a 14-day free trial."
+source_url: "https://nizlo.com/"
+category: "RMM Platforms"
+tags:
+  - "paid"
+  - "api"
+  - "rmm"
+  - "patch-management"
+  - "remote-access"
+icon_url: "https://icons.duckduckgo.com/ip3/nizlo.com.ico"
+markdown: "## Pricing\n\nPaid. Core $59/month and Scale $79/month, with unlimited endpoints and one technician included. 14-day free trial for up to 10 endpoints, no card required.\n\n## Links\n\n- Website: <https://nizlo.com/>\n- Pricing: <https://nizlo.com/pricing>\n"
+updated_at: "2026-12-07 17:40"
